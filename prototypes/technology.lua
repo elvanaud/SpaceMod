@@ -33,7 +33,7 @@ data:extend(
             recipe = "spacex-combinator"
         },
       },
-    prerequisites = {"rocket-silo"},
+    prerequisites = {"rocket-silo", "construction-robotics", "efficiency-module-3"},
     unit =
     {
       count = 6000 * researchCost / marathon_adj,
@@ -118,7 +118,7 @@ data:extend(
               recipe = "protection-field"
           },
         },	
-    prerequisites = {"space-construction"},
+    prerequisites = {"space-construction", "energy-shield-mk2-equipment"},
     unit =
     {
       count = 12000 * researchCost / marathon_adj,
@@ -146,7 +146,7 @@ data:extend(
                 recipe = "fusion-reactor"
             },
           },	
-    prerequisites = {"space-construction"},
+    prerequisites = {"space-construction", "fission-reactor-equipment"},
     unit =
     {
       count = 12000 * researchCost / marathon_adj,
@@ -285,7 +285,7 @@ data:extend(
               recipe = "command"
           },
         },		
-    prerequisites = {"space-construction"},
+    prerequisites = {"space-construction", "efficiency-module-3"},
     unit =
     {
       count = 24000 * researchCost / marathon_adj,
@@ -437,7 +437,7 @@ data:extend(
         },
       },
     prerequisites = {"ftl-theory-D1",
-                     "ftl-theory-D2"},
+                     "ftl-theory-D2", "efficiency-module-3"},
     unit =
     {
       count = 200000 * researchCost / marathon_adj,
