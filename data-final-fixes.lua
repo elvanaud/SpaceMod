@@ -57,3 +57,7 @@ if (mods['boblibrary'] and
 end
 
 end
+
+if (mods["angelspetrochem"]) then
+  require("prototypes.recipe-angels")
+end
